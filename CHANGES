@@ -1,2 +1,5 @@
-1.0.0 2026-12-11
+1.0.1	2026-12-26
+  - Restore the DECOMEG recording tree, document the cohort and source revision, clean header metadata and correct acquisition sidecars.
+
+1.0.0	2026-12-11
   - Initial BIDS release.

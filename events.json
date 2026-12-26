@@ -1,0 +1,5 @@
+{
+  "value": {"Description": "MEG trigger value or BrainVision marker description. Values are preserved without assigning experimental meanings."},
+  "sample": {"Description": "Event position in samples relative to recording onset."},
+  "trial_type": {"Description": "BrainVision marker type and description where present."}
+}

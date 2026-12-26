@@ -1,0 +1,240 @@
+BrainVision Data Exchange Header File Version 1.0
+; Data created by the BrainVision Recorder
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-32_ses-eeg02_task-typing_run-02_eeg.eeg
+MarkerFile=sub-32_ses-eeg02_task-typing_run-02_eeg.vmrk
+DataFormat=BINARY
+; Data orientation: MULTIPLEXED=ch1,pt1, ch2,pt1 ...
+DataOrientation=MULTIPLEXED
+NumberOfChannels=64
+; Sampling interval in microseconds
+SamplingInterval=1000
+
+[Binary Infos]
+BinaryFormat=INT_16
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,
+; <Resolution in "Unit">,<Unit>, Future extensions..
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in channel names are coded as "\1".
+Ch1=Fp1,,0.1,µV
+Ch2=Fp2,,0.1,µV
+Ch3=AF3,,0.1,µV
+Ch4=AF4,,0.1,µV
+Ch5=AF7,,0.1,µV
+Ch6=AF8,,0.1,µV
+Ch7=AFz,,0.1,µV
+Ch8=F1,,0.1,µV
+Ch9=F2,,0.1,µV
+Ch10=F3,,0.1,µV
+Ch11=F4,,0.1,µV
+Ch12=F5,,0.1,µV
+Ch13=F6,,0.1,µV
+Ch14=F7,,0.1,µV
+Ch15=F8,,0.1,µV
+Ch16=Fz,,0.1,µV
+Ch17=FC1,,0.1,µV
+Ch18=FC2,,0.1,µV
+Ch19=FC3,,0.1,µV
+Ch20=FC4,,0.1,µV
+Ch21=FC5,,0.1,µV
+Ch22=FC6,,0.1,µV
+Ch23=FT7,,0.1,µV
+Ch24=FT8,,0.1,µV
+Ch25=C1,,0.1,µV
+Ch26=C2,,0.1,µV
+Ch27=C3,,0.1,µV
+Ch28=C4,,0.1,µV
+Ch29=C5,,0.1,µV
+Ch30=C6,,0.1,µV
+Ch31=T7,,0.1,µV
+Ch32=T8,,0.1,µV
+Ch33=Cz,,0.1,µV
+Ch34=CP1,,0.1,µV
+Ch35=CP2,,0.1,µV
+Ch36=CP3,,0.1,µV
+Ch37=CP4,,0.1,µV
+Ch38=CP5,,0.1,µV
+Ch39=CP6,,0.1,µV
+Ch40=TP7,,0.1,µV
+Ch41=TP8,,0.1,µV
+Ch42=CPz,,0.1,µV
+Ch43=P1,,0.1,µV
+Ch44=P2,,0.1,µV
+Ch45=P3,,0.1,µV
+Ch46=P4,,0.1,µV
+Ch47=P5,,0.1,µV
+Ch48=P6,,0.1,µV
+Ch49=P7,,0.1,µV
+Ch50=P8,,0.1,µV
+Ch51=Pz,,0.1,µV
+Ch52=PO3,,0.1,µV
+Ch53=PO4,,0.1,µV
+Ch54=PO7,,0.1,µV
+Ch55=PO8,,0.1,µV
+Ch56=POz,,0.1,µV
+Ch57=O1,,0.1,µV
+Ch58=O2,,0.1,µV
+Ch59=Oz,,0.1,µV
+Ch60=M1,,0.1,µV
+Ch61=M2,,0.1,µV
+Ch62=RVEOG,,0.1,µV
+Ch63=LHEOG,,0.1,µV
+Ch64=RHEOG,,0.1,µV
+
+[Comment]
+
+BrainVision Recorder Professional   -   V. 1.25.0001
+
+
+A m p l i f i e r  S e t u p
+============================
+Number of channels: 64
+Sampling Rate [Hz]: 1000
+Sampling Interval [µS]: 1000
+
+Channels
+--------
+#     Name      Phys. Chn.    Resolution / Unit   Low Cutoff [s]   High Cutoff [Hz]   Notch [Hz]    Series Res. [kOhm] Gradient         Offset
+1     Fp1         1                0.1 µV             10             1000              Off                0                 
+2     Fp2         32               0.1 µV             10             1000              Off                0                 
+3     AF3         34               0.1 µV             10             1000              Off                0                 
+4     AF4         62               0.1 µV             10             1000              Off                0                 
+5     AF7         33               0.1 µV             10             1000              Off                0                 
+6     AF8         61               0.1 µV             10             1000              Off                0                 
+7     AFz         35               0.1 µV             10             1000              Off                0                 
+8     F1          36               0.1 µV             10             1000              Off                0                 
+9     F2          63               0.1 µV             10             1000              Off                0                 
+10    F3          3                0.1 µV             10             1000              Off                0                 
+11    F4          30               0.1 µV             10             1000              Off                0                 
+12    F5          37               0.1 µV             10             1000              Off                0                 
+13    F6          60               0.1 µV             10             1000              Off                0                 
+14    F7          4                0.1 µV             10             1000              Off                0                 
+15    F8          31               0.1 µV             10             1000              Off                0                 
+16    Fz          2                0.1 µV             10             1000              Off                0                 
+17    FC1         7                0.1 µV             10             1000              Off                0                 
+18    FC2         29               0.1 µV             10             1000              Off                0                 
+19    FC3         39               0.1 µV             10             1000              Off                0                 
+20    FC4         58               0.1 µV             10             1000              Off                0                 
+21    FC5         6                0.1 µV             10             1000              Off                0                 
+22    FC6         28               0.1 µV             10             1000              Off                0                 
+23    FT7         38               0.1 µV             10             1000              Off                0                 
+24    FT8         59               0.1 µV             10             1000              Off                0                 
+25    C1          40               0.1 µV             10             1000              Off                0                 
+26    C2          57               0.1 µV             10             1000              Off                0                 
+27    C3          8                0.1 µV             10             1000              Off                0                 
+28    C4          25               0.1 µV             10             1000              Off                0                 
+29    C5          41               0.1 µV             10             1000              Off                0                 
+30    C6          56               0.1 µV             10             1000              Off                0                 
+31    T7          9                0.1 µV             10             1000              Off                0                 
+32    T8          26               0.1 µV             10             1000              Off                0                 
+33    Cz          24               0.1 µV             10             1000              Off                0                 
+34    CP1         12               0.1 µV             10             1000              Off                0                 
+35    CP2         23               0.1 µV             10             1000              Off                0                 
+36    CP3         43               0.1 µV             10             1000              Off                0                 
+37    CP4         54               0.1 µV             10             1000              Off                0                 
+38    CP5         11               0.1 µV             10             1000              Off                0                 
+39    CP6         22               0.1 µV             10             1000              Off                0                 
+40    TP7         42               0.1 µV             10             1000              Off                0                 
+41    TP8         55               0.1 µV             10             1000              Off                0                 
+42    CPz         53               0.1 µV             10             1000              Off                0                 
+43    P1          44               0.1 µV             10             1000              Off                0                 
+44    P2          52               0.1 µV             10             1000              Off                0                 
+45    P3          14               0.1 µV             10             1000              Off                0                 
+46    P4          19               0.1 µV             10             1000              Off                0                 
+47    P5          45               0.1 µV             10             1000              Off                0                 
+48    P6          51               0.1 µV             10             1000              Off                0                 
+49    P7          15               0.1 µV             10             1000              Off                0                 
+50    P8          20               0.1 µV             10             1000              Off                0                 
+51    Pz          13               0.1 µV             10             1000              Off                0                 
+52    PO3         47               0.1 µV             10             1000              Off                0                 
+53    PO4         49               0.1 µV             10             1000              Off                0                 
+54    PO7         46               0.1 µV             10             1000              Off                0                 
+55    PO8         50               0.1 µV             10             1000              Off                0                 
+56    POz         48               0.1 µV             10             1000              Off                0                 
+57    O1          16               0.1 µV             10             1000              Off                0                 
+58    O2          18               0.1 µV             10             1000              Off                0                 
+59    Oz          17               0.1 µV             10             1000              Off                0                 
+60    M1          10               0.1 µV             10             1000              Off                0                 
+61    M2          21               0.1 µV             10             1000              Off                0                 
+62    RVEOG       27               0.1 µV             10             1000              Off                0                 
+63    LHEOG       5                0.1 µV             10             1000              Off                0                 
+64    RHEOG       64               0.1 µV             10             1000              Off                0                 
+
+S o f t w a r e  F i l t e r s
+==============================
+Disabled
+
+
+Test Signal from actiCAP is used.
+Impedances Imported from actiCAP Control Software:
+Impedance [kOhm] :
+Fp1:         27
+Fp2:         13
+AF3:         11
+AF4:          9
+AF7:         47
+AF8:         17
+AFz:         19
+F1:          20
+F2:           0
+F3:          19
+F4:          20
+F5:          52
+F6:          14
+F7:          36
+F8:          13
+Fz:           3
+FC1:          0
+FC2:          0
+FC3:         10
+FC4:         10
+FC5:         28
+FC6:         35
+FT7:         14
+FT8:         18
+C1:           6
+C2:          25
+C3:          15
+C4:           2
+C5:          14
+C6:          40
+T7:           2
+T8:          32
+Cz:           7
+CP1:         22
+CP2:          2
+CP3:         23
+CP4:          4
+CP5:          9
+CP6:         11
+TP7:         30
+TP8:         34
+CPz:          2
+P1:           6
+P2:           3
+P3:           6
+P4:          10
+P5:          31
+P6:           5
+P7:          31
+P8:          33
+Pz:          19
+PO3:         23
+PO4:         36
+PO7:          7
+PO8:         26
+POz:         14
+O1:          17
+O2:          24
+Oz:          39
+M1:          24
+M2:          36
+RVEOG:       37
+LHEOG:        7
+RHEOG:        7
+Gnd:         16
+Ref:         12
