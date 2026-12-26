@@ -27,3 +27,25 @@ Zhang et al., Methods, Participants (https://arxiv.org/abs/2502.07429) state “
 ## Privacy and quality control
 
 The conversion removes the source identifiers from participant metadata, strips BrainVision segment timestamps and impedance clock times, and replaces local split-file paths with relative references. The FIF files use anonymized time values. The NeuralReport in `derivatives/neuralreport/` covers the 117 EEG runs only. Its 27.69 hours describe the EEG subset.
+
+## Summary of recordings and channels
+
+Across 38 subject labels and 89 sessions, the dataset contains 260 recordings (143 MEG runs and 117 EEG runs).
+
+- **Sampling rates:** 1000 Hz (117 EEG runs and 24 MEG runs) and 2048 Hz (119 MEG runs).
+- **Channel counts and auxiliary types:** MEG runs contain 312 channels (102 magnetometers, 204 planar gradiometers, plus auxiliary channels including `ECG`). EEG runs contain 64–65 channels including `EOG` (three ocular channels in 114 runs; one miscellaneous channel in three runs).
+
+## Directory layout
+
+```text
+dataset_description.json       Dataset metadata and provenance
+README.md                      This documentation
+CHANGES                        Version history
+LICENSE                        CC-BY-NC-4.0 license text
+participants.tsv/json          Subject inventory and column definitions
+derivatives/neuralreport/      QC report
+sub-*/ses-*/
+  *_scans.tsv                  Scan inventory
+  meg/                         FIF recordings, sidecars, channels, events, coordsystem
+  eeg/                         BrainVision recordings, sidecars, channels, events
+```
