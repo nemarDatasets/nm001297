@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "DECOMEG: Brain Activity During Typing (MEG & EEG)",
+  "description": "DECOMEG is a BIDS conversion of raw MEG and EEG recordings acquired at the Basque Center on Cognition, Brain and Language (BCBL) while participants typed Spanish sentences from memory and performed a finger-tapping localizer. It comprises 143 MEG runs and 117 EEG runs across 89 sessions and 38 subject labels. The recordings support research on decoding typed language from noninvasive brain activity.",
+  "methods_description": "Participants read a sentence word by word, waited for a cue, and typed it from memory without visual feedback. A finger-tapping localizer was also recorded. MEG was recorded with 102 magnetometers and 204 planar gradiometers at 2,048 Hz or 1,000 Hz. EEG was recorded with 61-64 EEG channels plus ocular channels at 1,000 Hz.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jarod Lévy": {
       "orcid": "0000-0002-3915-6972"
@@ -18,58 +23,7 @@
       "orcid": "0000-0002-2121-170X"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.1038/s41593-026-02303-2",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001297",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001297",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "DECOMEG: Brain Activity During Typing (MEG & EEG)",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg",
-    "meg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "281 GB (546 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".fif",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "DECOMEG is a BIDS conversion of raw magnetoencephalography (MEG) and electroencephalography (EEG) recordings acquired at the Basque Center on Cognition, Brain and Language (BCBL). Participants typed memorized Spanish sentences after reading them word by word, and also performed a finger-tapping localizer task. The dataset comprises 143 MEG runs and 117 EEG runs, and was built to support research on decoding typed language from noninvasive brain activity. Note that the recording groups extend beyond the published analysis cohort: the 38 participant labels should not be interpreted as a verified count of distinct people, and participant-level analyses should be restricted until the source authors confirm the grouping.",
-  "methods_description": "MEG was recorded with 102 magnetometers and 204 planar gradiometers at 2,048 Hz or 1,000 Hz. EEG was recorded at 1,000 Hz with 61 or 64 EEG channels, plus ocular channels in most runs. In the typing task, participants read a sentence word by word, waited for a cue, and typed it from memory without visual feedback. A finger-tapping localizer task was also recorded. Duplicate MEG directories, empty-room recordings and test data were excluded from the conversion.",
   "keywords": [
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
     {
       "term": "MEG"
     },
@@ -89,5 +43,41 @@
       "term": "finger tapping"
     }
   ],
-  "source_hash": "bfd7110017d467f6710901efb7e59c57722785ffb9cef39f2e09007771cb033b"
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41593-026-02303-2",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001297",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001297",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg",
+    "meg"
+  ],
+  "sizes": [
+    "281 GB (546 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".fif",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "source_hash": "5fb3418afbd7c1029f1a3e1796b6b02057bf9f5d97b646cebbb12535e070f31d"
 }
