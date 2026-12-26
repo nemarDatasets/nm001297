@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DECOMEG: Brain Activity During Typing (MEG & EEG)",
-  "description": "DECOMEG is a BIDS conversion of raw MEG and EEG recordings acquired at the Basque Center on Cognition, Brain and Language (BCBL) while participants typed Spanish sentences from memory and performed a finger-tapping localizer. It comprises 143 MEG runs and 117 EEG runs across 89 sessions and 38 subject labels. The recordings support research on decoding typed language from noninvasive brain activity.",
-  "methods_description": "Participants read a sentence word by word, waited for a cue, and typed it from memory without visual feedback. A finger-tapping localizer was also recorded. MEG was recorded with 102 magnetometers and 204 planar gradiometers at 2,048 Hz or 1,000 Hz. EEG was recorded with 61-64 EEG channels plus ocular channels at 1,000 Hz.",
+  "description": "DECOMEG is a BIDS conversion of raw MEG and EEG recordings acquired at the Basque Center on Cognition, Brain and Language (BCBL) while Spanish-speaking adults typed memorized sentences and performed a finger-tapping localizer. It comprises 143 MEG runs and 117 EEG runs across 89 sessions, totaling about 57 hours of recording. The data support research on decoding typed language from noninvasive brain activity.",
+  "methods_description": "Participants read a sentence word by word, waited for a cue, and typed it from memory while a square rotated with each keypress and the typed characters were hidden. A finger-tapping localizer task was also recorded. MEG was acquired with a MEGIN Elekta Neuromag system (306 MEG channels plus EOG/ECG) and EEG with a Brain Products system (61-64 EEG channels plus EOG), mostly at 1000 or 2048 Hz.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,20 +34,20 @@
       "term": "typing"
     },
     {
-      "term": "language production"
-    },
-    {
       "term": "brain decoding"
     },
     {
       "term": "finger tapping"
+    },
+    {
+      "term": "language production"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41593-026-02303-2",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001297",
@@ -79,5 +79,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "5fb3418afbd7c1029f1a3e1796b6b02057bf9f5d97b646cebbb12535e070f31d"
+  "source_hash": "c2bcf7edf2ea935339a77998903eb19a7590c5ff34182d0eaff844c5dd808c5b"
 }
