@@ -1,3 +1,6 @@
+1.0.2	2026-12-26
+  - Correct the MEG channel totals and typing feedback description. Break down runs by task and document analysis exclusions.
+
 1.0.1	2026-12-26
   - Restore the DECOMEG recording tree, document the cohort and source revision, clean header metadata and correct acquisition sidecars.
 

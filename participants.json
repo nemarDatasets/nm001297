@@ -3,10 +3,15 @@
     "Description": "BIDS label for a recording group. See the cohort limits in the README."
   },
   "modalities": {
-    "Description": "Available neural modalities for this participant."
+    "Description": "Recording modalities under this label.",
+    "Levels": {
+      "meg": "MEG only",
+      "eeg": "EEG only",
+      "meg+eeg": "Both MEG and EEG"
+    }
   },
   "n_meg_runs": {
-    "Description": "Number of MEG FIFF recordings."
+    "Description": "Number of MEG runs, counting split FIF parts of a run together."
   },
   "n_eeg_runs": {
     "Description": "Number of EEG BrainVision recordings."

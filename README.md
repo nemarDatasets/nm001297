@@ -10,15 +10,29 @@ This conversion contains raw MEG and EEG recordings of Spanish sentence typing a
 
 The source card lists 231 FIF files and 117 BrainVision triplets. The conversion comprises 143 MEG runs stored in 201 FIF parts after re-saving and splitting, plus all 117 EEG runs. The conversion excluded duplicate MEG directories, empty-room and test data. The source's 84 MEG and 62 EEG MATLAB behavioral logs are omitted.
 
-Zhang et al. describe 35 volunteers, 20 per modality with five in both. One MEG participant was excluded from analysis. The source card reports 19 MEG participants after merging repeated sessions and applying exclusions. This broader recording inventory has 21 MEG groups and 22 EEG groups with five shared labels. It retains runs outside the analysis selection. The correspondence of the additional groups to distinct people remains unresolved. Restrict participant-level analyses until the source authors confirm the grouping.
+Zhang et al. describe 35 volunteers, 20 per modality with five in both. One MEG participant was excluded from analysis. The source card reports 19 MEG participants after merging repeated sessions and applying exclusions. This recording inventory has 21 MEG groups and 22 EEG groups with five shared labels. It retains runs outside the analysis selection. The authors’ [Brain2Qwerty loader](https://github.com/facebookresearch/brain2qwerty/blob/5f9889621d0df391c5aab37c996683d308e6e926/studies/spanishbcbl.py) skips a left-handed MEG group and filters EEG files for naming issues, interrupted sessions and missing or mismatched logs. It also skips tapping for the typing analysis. These selection rules do not establish the identities of the extra groups. Restrict participant-level analyses until the source authors confirm the grouping.
 
 ## Tasks and files
 
-- `task-typing` denotes sentence blocks. Participants read a sentence word by word, waited for a cue and typed from memory without visual feedback.
+- `task-typing` denotes sentence blocks. Participants read a sentence word by word, waited for a cue and typed from memory. A square rotated with each keypress, but the typed characters were hidden.
 - `task-tapping` denotes the finger-tapping localizer. Session labels identify the modality and session sequence. Run numbers distinguish blocks within each task and session.
 - Event tables give recording triggers where available. They do not reconstruct word or sentence timing from the omitted logs.
 
-The source describes both systems at 1,000 Hz. The FIF headers distinguish 119 MEG runs at 2,048 Hz and 24 at 1,000 Hz. Each has 102 magnetometers and 204 planar gradiometers. The EEG files are sampled at 1,000 Hz. The channel tables describe 114 runs with 61 EEG and three ocular channels and three runs with 64 EEG channels and one miscellaneous channel. The EEG reference is unspecified in the headers. The paper's offline filtering and downsampling for analysis were not applied here.
+## Recordings and channels
+
+The 89 sessions contain 260 recordings totaling 57.34 hours by the recording sidecars. MEG accounts for 106 typing and 37 tapping runs. EEG accounts for 88 typing and 29 tapping runs. Split FIF parts count as one run.
+
+The source card describes both systems at 1000 Hz. The table reports the sampling frequencies and channel counts in this conversion. The source does not explain the difference for the 119 MEG runs at 2048 Hz. The paper’s offline filtering and downsampling to 50 Hz were analysis steps.
+
+| System | Runs | Sampling rate | Total channels | Channel composition |
+|---|---:|---:|---:|---|
+| MEGIN Elekta Neuromag | 119 | 2048 Hz | 312 | 306 MEG, 2 EOG, 1 ECG, 3 triggers |
+| MEGIN Elekta Neuromag | 14 | 1000 Hz | 322 | 306 MEG, 2 EOG, 1 ECG, 1 trigger, 11 system clocks, 1 miscellaneous |
+| MEGIN Elekta Neuromag | 10 | 1000 Hz | 309 | 306 MEG, 3 triggers |
+| Brain Products EEG | 114 | 1000 Hz | 64 | 61 EEG, 3 EOG |
+| Brain Products EEG | 3 | 1000 Hz | 65 | 64 EEG, 1 miscellaneous |
+
+Each MEG run has 102 magnetometers and 204 planar gradiometers. The sidecars count the 11 system clocks among the 12 miscellaneous channels where present. The EEG reference is unspecified in the headers.
 
 ## Ethics
 
@@ -27,13 +41,6 @@ Zhang et al., Methods, Participants (https://arxiv.org/abs/2502.07429) state “
 ## Privacy and quality control
 
 The conversion removes the source identifiers from participant metadata, strips BrainVision segment timestamps and impedance clock times, and replaces local split-file paths with relative references. The FIF files use anonymized time values. The NeuralReport in `derivatives/neuralreport/` covers the 117 EEG runs only. Its 27.69 hours describe the EEG subset.
-
-## Summary of recordings and channels
-
-Across 38 subject labels and 89 sessions, the dataset contains 260 recordings (143 MEG runs and 117 EEG runs).
-
-- **Sampling rates:** 1000 Hz (117 EEG runs and 24 MEG runs) and 2048 Hz (119 MEG runs).
-- **Channel counts and auxiliary types:** MEG runs contain 312 channels (102 magnetometers, 204 planar gradiometers, plus auxiliary channels including `ECG`). EEG runs contain 64–65 channels including `EOG` (three ocular channels in 114 runs; one miscellaneous channel in three runs).
 
 ## Directory layout
 
