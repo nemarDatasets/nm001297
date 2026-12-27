@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DECOMEG: Brain Activity During Typing (MEG & EEG)",
-  "description": "DECOMEG is a BIDS conversion of raw MEG and EEG recordings acquired at the Basque Center on Cognition, Brain and Language (BCBL) while Spanish-speaking adults typed memorized sentences and performed a finger-tapping localizer. It comprises 143 MEG runs and 117 EEG runs across 89 sessions, totaling about 57 hours of recording. The data support research on decoding typed language from noninvasive brain activity.",
-  "methods_description": "Participants read a sentence word by word, waited for a cue, and typed it from memory while a square rotated with each keypress and the typed characters were hidden. A finger-tapping localizer task was also recorded. MEG was acquired with a MEGIN Elekta Neuromag system (306 MEG channels plus EOG/ECG) and EEG with a Brain Products system (61-64 EEG channels plus EOG), mostly at 1000 or 2048 Hz.",
+  "description": "DECOMEG is a BIDS conversion of raw MEG and EEG recordings from Spanish sentence typing and finger-tapping tasks, collected at the Basque Center on Cognition, Brain and Language (BCBL). Participants read sentences word by word and typed them from memory, with typed characters hidden. The dataset includes 143 MEG runs (MEGIN Elekta Neuromag) and 117 EEG runs (Brain Products), and supports research on decoding typed language from noninvasive brain activity.",
+  "methods_description": "MEG was recorded with a MEGIN Elekta Neuromag system (102 magnetometers, 204 planar gradiometers, plus EOG/ECG/trigger channels) and EEG with a Brain Products system (61-64 EEG channels plus EOG). Tasks were sentence typing from memory and a finger-tapping localizer. Sampling rates were 1000 Hz or 2048 Hz for MEG and 1000 Hz for EEG.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,10 +37,10 @@
       "term": "brain decoding"
     },
     {
-      "term": "finger tapping"
+      "term": "language production"
     },
     {
-      "term": "language production"
+      "term": "finger tapping"
     }
   ],
   "related_identifiers": [
@@ -79,5 +79,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "c2bcf7edf2ea935339a77998903eb19a7590c5ff34182d0eaff844c5dd808c5b"
+  "source_hash": "c1bca284955779a53c54953996911f1ece90f157036f7ba37286744c47a57ee1"
 }
