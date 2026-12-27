@@ -15,7 +15,7 @@
   "EEGChannelCount": 0,
   "EOGChannelCount": 2,
   "ECGChannelCount": 1,
-  "MiscChannelCount": 12,
+  "MiscChannelCount": 1,
   "TriggerChannelCount": 1,
   "ContinuousHeadLocalization": false
 }
