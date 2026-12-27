@@ -56,3 +56,16 @@ sub-*/ses-*/
   meg/                         FIF recordings, sidecars, channels, events, coordsystem
   eeg/                         BrainVision recordings, sidecars, channels, events
 ```
+
+## Channel QC
+
+### EEG `Audio` channel inspection
+All 3 occurrences of the `Audio` channel (`MISC`, `sfreq=1000.0 Hz`, Nyquist `500 Hz`) appear in `sub-26_ses-eeg02` and were inspected across their entire recording duration:
+- `sub-26_ses-eeg02_task-tapping_run-01`: `dur=476.6s`, `min=-44.71`, `max=-18.46`, `std=1.938`, `rms=31.91`, `frac_nonzero=1.000`, `voice_band_frac(80-499Hz)=0.1760`
+- `sub-26_ses-eeg02_task-typing_run-01`: `dur=1091.2s`, `min=-41.35`, `max=-25.64`, `std=1.929`, `rms=31.98`, `frac_nonzero=1.000`, `voice_band_frac(80-499Hz)=0.1716`
+- `sub-26_ses-eeg02_task-typing_run-02`: `dur=1368.3s`, `min=-42.42`, `max=-26.71`, `std=1.927`, `rms=32.07`, `frac_nonzero=1.000`, `voice_band_frac(80-499Hz)=0.1712`
+
+All three show a constant DC offset around `-32` with stationary low-amplitude variance (`std=1.93`) and no speech/audio bursts (and `500 Hz` Nyquist cannot represent intelligible speech).
+
+### MEG dead/near-zero channel scan
+All `143` MEG recordings with `*_channels.tsv` (`26,630` total channel rows) were scanned (`allow_maxshield=True`, central 60 s window). Using the quantitative threshold `std == 0.0` or `std < 1e-4 * median_meg_std`, **422 dead/near-zero MEG channels** were marked `status="bad"` (`status_description="no signal / near-zero amplitude (<1e-4 * median MEG std)"`) across **53** `*_channels.tsv` files.
