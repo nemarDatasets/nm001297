@@ -36,7 +36,7 @@ Each MEG run has 102 magnetometers and 204 planar gradiometers. The sidecars cou
 
 ## Ethics
 
-Zhang et al., Methods, Participants (https://arxiv.org/abs/2502.07429) state “The study was approved by the local ethics committee.” The dataset card states “Recordings are from consenting healthy adult volunteers under the study's approved ethics protocol at BCBL.”
+Lévy et al. (Nature Neuroscience, https://doi.org/10.1038/s41593-026-02303-2), Methods, Participants, state: “Participants gave their informed consent and were compensated 12 euros per hour for their participation.” and “This study was approved by the local ethics committee.” The paper does not name the committee or give a protocol number. Zhang et al. (https://arxiv.org/abs/2502.07429) use the same sentence. The dataset card states “Recordings are from consenting healthy adult volunteers under the study's approved ethics protocol at BCBL.” We have not confirmed the committee name or protocol number with the source authors.
 
 ## Privacy and quality control
 
@@ -65,7 +65,7 @@ All 3 occurrences of the `Audio` channel (`MISC`, `sfreq=1000.0 Hz`, Nyquist `50
 - `sub-26_ses-eeg02_task-typing_run-01`: `dur=1091.2s`, `min=-41.35`, `max=-25.64`, `std=1.929`, `rms=31.98`, `frac_nonzero=1.000`, `voice_band_frac(80-499Hz)=0.1716`
 - `sub-26_ses-eeg02_task-typing_run-02`: `dur=1368.3s`, `min=-42.42`, `max=-26.71`, `std=1.927`, `rms=32.07`, `frac_nonzero=1.000`, `voice_band_frac(80-499Hz)=0.1712`
 
-All three show a constant DC offset around `-32` with stationary low-amplitude variance (`std=1.93`) and no speech/audio bursts (and `500 Hz` Nyquist cannot represent intelligible speech).
+All three show a constant DC offset around `-32` with stationary low-amplitude variance (`std=1.93`) and no speech/audio bursts (and `500 Hz` Nyquist cannot represent intelligible speech). This check is statistical only: no one listened to the channel, and only part of each recording was examined in earlier checks. The channel is kept as recorded; it is not a verified microphone and not a verified stimulus.
 
 ### MEG dead/near-zero channel scan
 All `143` MEG `*_channels.tsv` files (`85` non-split + `58` split-pair TSVs covering all `201` `*_meg.fif` files; `44,726` total channel rows) were scanned (`allow_maxshield=True`, central 60 s window). Using the quantitative threshold `std == 0.0` or `std < 1e-4 * median_meg_std`, **475 dead/near-zero MEG channels** were newly marked `status="bad"` (`422` across `53` non-split TSVs; `53` across `4` split-pair TSVs, with `387` already marked bad in split-pair TSVs), bringing total `status="bad"` entries to **1075** across **124** `*_channels.tsv` files.
