@@ -12,7 +12,7 @@ MEG0143	MEGGRADPLANAR	T/m	2048.0	good
 MEG0142	MEGGRADPLANAR	T/m	2048.0	good	
 MEG0141	MEGMAG	T	2048.0	good	
 MEG0213	MEGGRADPLANAR	T/m	2048.0	good	
-MEG0212	MEGGRADPLANAR	T/m	2048.0	good	
+MEG0212	MEGGRADPLANAR	T/m	2048.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG0211	MEGMAG	T	2048.0	bad	dead or near-zero channel (std==0 or <1e-4*median_meg_std across split MEG recordings)
 MEG0222	MEGGRADPLANAR	T/m	2048.0	good	
 MEG0223	MEGGRADPLANAR	T/m	2048.0	good	
@@ -45,7 +45,7 @@ MEG0432	MEGGRADPLANAR	T/m	2048.0	good
 MEG0433	MEGGRADPLANAR	T/m	2048.0	good	
 MEG0431	MEGMAG	T	2048.0	good	
 MEG0443	MEGGRADPLANAR	T/m	2048.0	good	
-MEG0442	MEGGRADPLANAR	T/m	2048.0	good	
+MEG0442	MEGGRADPLANAR	T/m	2048.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG0441	MEGMAG	T	2048.0	good	
 MEG0513	MEGGRADPLANAR	T/m	2048.0	good	
 MEG0512	MEGGRADPLANAR	T/m	2048.0	good	
@@ -182,7 +182,7 @@ MEG1621	MEGMAG	T	2048.0	good
 MEG1632	MEGGRADPLANAR	T/m	2048.0	good	
 MEG1633	MEGGRADPLANAR	T/m	2048.0	good	
 MEG1631	MEGMAG	T	2048.0	bad	dead or near-zero channel (std==0 or <1e-4*median_meg_std across split MEG recordings)
-MEG1643	MEGGRADPLANAR	T/m	2048.0	good	
+MEG1643	MEGGRADPLANAR	T/m	2048.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG1642	MEGGRADPLANAR	T/m	2048.0	good	
 MEG1641	MEGMAG	T	2048.0	good	
 MEG1713	MEGGRADPLANAR	T/m	2048.0	good	
@@ -227,7 +227,7 @@ MEG2011	MEGMAG	T	2048.0	good
 MEG2023	MEGGRADPLANAR	T/m	2048.0	good	
 MEG2022	MEGGRADPLANAR	T/m	2048.0	good	
 MEG2021	MEGMAG	T	2048.0	good	
-MEG2032	MEGGRADPLANAR	T/m	2048.0	good	
+MEG2032	MEGGRADPLANAR	T/m	2048.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG2033	MEGGRADPLANAR	T/m	2048.0	good	
 MEG2031	MEGMAG	T	2048.0	good	
 MEG2042	MEGGRADPLANAR	T/m	2048.0	good	
@@ -243,7 +243,7 @@ MEG2133	MEGGRADPLANAR	T/m	2048.0	good
 MEG2132	MEGGRADPLANAR	T/m	2048.0	good	
 MEG2131	MEGMAG	T	2048.0	good	
 MEG2143	MEGGRADPLANAR	T/m	2048.0	good	
-MEG2142	MEGGRADPLANAR	T/m	2048.0	good	
+MEG2142	MEGGRADPLANAR	T/m	2048.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG2141	MEGMAG	T	2048.0	good	
 MEG2212	MEGGRADPLANAR	T/m	2048.0	good	
 MEG2213	MEGGRADPLANAR	T/m	2048.0	good	
@@ -280,7 +280,7 @@ MEG2432	MEGGRADPLANAR	T/m	2048.0	good
 MEG2431	MEGMAG	T	2048.0	good	
 MEG2442	MEGGRADPLANAR	T/m	2048.0	good	
 MEG2443	MEGGRADPLANAR	T/m	2048.0	good	
-MEG2441	MEGMAG	T	2048.0	good	
+MEG2441	MEGMAG	T	2048.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG2512	MEGGRADPLANAR	T/m	2048.0	good	
 MEG2513	MEGGRADPLANAR	T/m	2048.0	good	
 MEG2511	MEGMAG	T	2048.0	good	
@@ -303,7 +303,7 @@ MEG2633	MEGGRADPLANAR	T/m	2048.0	good
 MEG2632	MEGGRADPLANAR	T/m	2048.0	good	
 MEG2631	MEGMAG	T	2048.0	good	
 MEG2642	MEGGRADPLANAR	T/m	2048.0	good	
-MEG2643	MEGGRADPLANAR	T/m	2048.0	good	
+MEG2643	MEGGRADPLANAR	T/m	2048.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG2641	MEGMAG	T	2048.0	good	
 EOG061	EOG	V	2048.0	good	
 EOG062	EOG	V	2048.0	good	

@@ -13,7 +13,7 @@ MEG0142	MEGGRADPLANAR	T/m	1000.0	good
 MEG0141	MEGMAG	T	1000.0	good	
 MEG0213	MEGGRADPLANAR	T/m	1000.0	good	
 MEG0212	MEGGRADPLANAR	T/m	1000.0	good	
-MEG0211	MEGMAG	T	1000.0	good	
+MEG0211	MEGMAG	T	1000.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG0222	MEGGRADPLANAR	T/m	1000.0	good	
 MEG0223	MEGGRADPLANAR	T/m	1000.0	good	
 MEG0221	MEGMAG	T	1000.0	good	
@@ -25,7 +25,7 @@ MEG0242	MEGGRADPLANAR	T/m	1000.0	good
 MEG0241	MEGMAG	T	1000.0	good	
 MEG0313	MEGGRADPLANAR	T/m	1000.0	good	
 MEG0312	MEGGRADPLANAR	T/m	1000.0	good	
-MEG0311	MEGMAG	T	1000.0	good	
+MEG0311	MEGMAG	T	1000.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG0322	MEGGRADPLANAR	T/m	1000.0	good	
 MEG0323	MEGGRADPLANAR	T/m	1000.0	good	
 MEG0321	MEGMAG	T	1000.0	good	
@@ -73,7 +73,7 @@ MEG0643	MEGGRADPLANAR	T/m	1000.0	good
 MEG0641	MEGMAG	T	1000.0	bad	no signal / near-zero amplitude (<1e-4 * median MEG std)
 MEG0713	MEGGRADPLANAR	T/m	1000.0	good	
 MEG0712	MEGGRADPLANAR	T/m	1000.0	good	
-MEG0711	MEGMAG	T	1000.0	good	
+MEG0711	MEGMAG	T	1000.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG0723	MEGGRADPLANAR	T/m	1000.0	good	
 MEG0722	MEGGRADPLANAR	T/m	1000.0	good	
 MEG0721	MEGMAG	T	1000.0	good	

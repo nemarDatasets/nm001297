@@ -65,7 +65,11 @@ All 3 occurrences of the `Audio` channel (`MISC`, `sfreq=1000.0 Hz`, Nyquist `50
 - `sub-26_ses-eeg02_task-typing_run-01`: `dur=1091.2s`, `min=-41.35`, `max=-25.64`, `std=1.929`, `rms=31.98`, `frac_nonzero=1.000`, `voice_band_frac(80-499Hz)=0.1716`
 - `sub-26_ses-eeg02_task-typing_run-02`: `dur=1368.3s`, `min=-42.42`, `max=-26.71`, `std=1.927`, `rms=32.07`, `frac_nonzero=1.000`, `voice_band_frac(80-499Hz)=0.1712`
 
-All three show a constant DC offset around `-32` with stationary low-amplitude variance (`std=1.93`) and no speech/audio bursts (and `500 Hz` Nyquist cannot represent intelligible speech). This check is statistical only: no one listened to the channel, and only part of each recording was examined in earlier checks. The channel is kept as recorded; it is not a verified microphone and not a verified stimulus.
+All three show a constant DC offset around `-32` with stationary low-amplitude variance (`std=1.93`) and no speech/audio bursts. The BrainVision headers set a high cutoff of 100 Hz for this channel, which leaves hardly any intelligible speech. This check is statistical only: no one listened to the channel, and only part of each recording was examined in earlier checks. The channel is kept as recorded; it is not a verified microphone and not a verified stimulus.
 
-### MEG dead/near-zero channel scan
-All `143` MEG `*_channels.tsv` files (`85` non-split + `58` split-pair TSVs covering all `201` `*_meg.fif` files; `44,726` total channel rows) were scanned (`allow_maxshield=True`, central 60 s window). Using the quantitative threshold `std == 0.0` or `std < 1e-4 * median_meg_std`, **475 dead/near-zero MEG channels** were newly marked `status="bad"` (`422` across `53` non-split TSVs; `53` across `4` split-pair TSVs, with `387` already marked bad in split-pair TSVs), bringing total `status="bad"` entries to **1075** across **124** `*_channels.tsv` files.
+### MEG channels without signal
+The 143 MEG channel tables (44,726 rows for the 201 FIF files) mark 1,195 entries as `bad` in 131 tables: 829 magnetometers and 366 planar gradiometers.
+
+- 1,075 of them were marked up to version 1.0.3. The last of these checks used 60 s in the middle of each recording and a limit of 1e-4 of the median standard deviation of the MEG channels.
+- 120 more, in 25 tables, were added in version 1.0.4. For 119 of them the standard deviation is below 1% of the median of their sensor type in at least half of the stretches checked (five stretches of 8 s, spread over each FIF file); twelve are constant. One magnetometer of `sub-03_ses-meg02_task-typing_run-01` changes between no signal and more than 50 times the median.
+- In the same recording, 35 other magnetometers have no signal in the first stretch only. They stay `good`; check the start of the recording before use.

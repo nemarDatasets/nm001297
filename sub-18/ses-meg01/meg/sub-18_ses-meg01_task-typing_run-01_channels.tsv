@@ -100,7 +100,7 @@ MEG0933	MEGGRADPLANAR	T/m	2048.0	good
 MEG0931	MEGMAG	T	2048.0	good	
 MEG0942	MEGGRADPLANAR	T/m	2048.0	good	
 MEG0943	MEGGRADPLANAR	T/m	2048.0	good	
-MEG0941	MEGMAG	T	2048.0	good	
+MEG0941	MEGMAG	T	2048.0	bad	no signal: SD below 1% of the median of its sensor type in at least half of the stretches checked
 MEG1013	MEGGRADPLANAR	T/m	2048.0	good	
 MEG1012	MEGGRADPLANAR	T/m	2048.0	good	
 MEG1011	MEGMAG	T	2048.0	good	

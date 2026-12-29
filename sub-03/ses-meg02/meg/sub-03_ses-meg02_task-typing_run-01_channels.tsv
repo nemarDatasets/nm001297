@@ -109,7 +109,7 @@ MEG1022	MEGGRADPLANAR	T/m	1000.0	good
 MEG1021	MEGMAG	T	1000.0	good	
 MEG1032	MEGGRADPLANAR	T/m	1000.0	good	
 MEG1033	MEGGRADPLANAR	T/m	1000.0	good	
-MEG1031	MEGMAG	T	1000.0	good	
+MEG1031	MEGMAG	T	1000.0	bad	unusable: no signal in 2 and more than 50 times the median of its sensor type in 2 of 5 stretches checked
 MEG1043	MEGGRADPLANAR	T/m	1000.0	good	
 MEG1042	MEGGRADPLANAR	T/m	1000.0	good	
 MEG1041	MEGMAG	T	1000.0	good	
