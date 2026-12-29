@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DECOMEG: Brain Activity During Typing (MEG & EEG)",
-  "description": "DECOMEG is a BIDS conversion of raw MEG and EEG recordings from healthy adult volunteers at the Basque Center on Cognition, Brain and Language (BCBL). Participants typed memorized Spanish sentences and performed a finger-tapping localizer. The dataset includes 143 MEG runs (Elekta Neuromag) and 117 EEG runs (Brain Products), supporting research on decoding typed language from noninvasive brain activity. Note: the recording groups extend beyond the analysis cohort, and the 38 subject labels should not be interpreted as a verified count of distinct people. Participant-level analyses should be restricted until the source authors confirm the grouping.",
-  "methods_description": "Participants read a sentence word by word, waited for a cue, and typed it from memory while typed characters were hidden. A finger-tapping localizer task was also recorded. MEG was acquired with a MEGIN Elekta Neuromag system (102 magnetometers, 204 planar gradiometers, EOG, ECG) and EEG with a Brain Products system (61-64 EEG channels plus EOG), at 1000 Hz. 119 of the 143 MEG runs were recorded at 2048 Hz; the source does not explain this difference from the documented 1000 Hz.",
+  "description": "DECOMEG is a BIDS conversion of raw MEG and EEG recordings from Spanish sentence typing and finger-tapping tasks, collected at the Basque Center on Cognition, Brain and Language (BCBL). It includes 143 MEG runs recorded on a MEGIN Elekta Neuromag system and 117 EEG runs recorded on a Brain Products system, from healthy adult volunteers. The recordings support research on decoding typed sentences from noninvasive brain activity.",
+  "methods_description": "Participants read a sentence word by word, waited for a cue and typed it from memory. A square rotated with each keypress, and the typed characters were hidden. A finger-tapping localizer was also recorded. MEG was recorded with a 306-channel MEGIN Elekta Neuromag system (102 magnetometers, 204 planar gradiometers) with EOG and ECG. EEG was recorded with a 64-channel Brain Products system. Sampling rates were 1000 Hz or 2048 Hz.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,5 +79,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "fbfcc8289c194dfc840a06de3a7383bcb70725deda833ee1e1c69000325d1281"
+  "source_hash": "5ed7bfea35f3417fe11ecd3d654b1b190b3acf0b5915f24735979d9ebcb6da92"
 }
