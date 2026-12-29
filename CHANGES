@@ -1,3 +1,7 @@
+1.0.5	2026-12-29
+  - channels.tsv of sub-26 ses-eeg02 (3 tables): description of the Audio channel added.
+  - README: MEG labels of the source that belong to the same person, and how they are joined here. No recording changed.
+
 1.0.4	2026-12-29
   - Marked 120 more MEG channel entries without signal as bad in 25 channel tables; README gives the new totals and the method. No recording changed.
   - README: sentence on the frequency range of the Audio channel corrected.

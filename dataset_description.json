@@ -1,6 +1,6 @@
 {
   "Name": "DECOMEG: Brain Activity During Typing (MEG & EEG)",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
