@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001297-blue)](https://doi.org/10.82901/nemar.nm001297)
+
 # DECOMEG: Brain Activity During Typing (MEG & EEG)
 
 This conversion contains raw MEG and EEG recordings of Spanish sentence typing and finger tapping at the Basque Center on Cognition, Brain and Language (BCBL). The recording groups extend beyond the analysis cohort. Do not interpret the 38 labels as a verified count of distinct people.
